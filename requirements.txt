@@ -1,0 +1,3 @@
+# Requirements for Ollama Model Editor
+# This application uses only standard library modules
+# No additional packages are required beyond Python 3.x
